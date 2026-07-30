@@ -1,0 +1,35 @@
+                                OLS Regression Results                                
+======================================================================================
+Dep. Variable:     delta_fraction_adapted_any   R-squared:                       0.900
+Model:                                    OLS   Adj. R-squared:                  0.900
+Method:                         Least Squares   F-statistic:                     4432.
+Date:                        Tue, 02 Jun 2026   Prob (F-statistic):               0.00
+Time:                                13:35:24   Log-Likelihood:                 24018.
+No. Observations:                        5400   AIC:                        -4.801e+04
+Df Residuals:                            5388   BIC:                        -4.793e+04
+Df Model:                                  11                                         
+Covariance Type:                    nonrobust                                         
+==========================================================================================================
+                                             coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------
+Intercept                                 -0.0091      0.000    -31.623      0.000      -0.010      -0.009
+C(social_scenario)[T.high_SN]             -0.0041      0.000    -39.700      0.000      -0.004      -0.004
+C(social_scenario)[T.low_SN]               0.0030      0.000     29.445      0.000       0.003       0.003
+C(relation_scenario)[T.indifferent]     3.847e-06      0.000      0.035      0.972      -0.000       0.000
+C(relation_scenario)[T.neighbor_focus] -2.778e-06      0.000     -0.025      0.980      -0.000       0.000
+C(relation_scenario)[T.other_focus]     2.488e-07      0.000      0.002      0.998      -0.000       0.000
+C(set_hh_adapted_at_start)[T.0.75]        -0.0021      0.000    -13.995      0.000      -0.002      -0.002
+C(set_hh_adapted_at_start)[T.False]        0.0160      0.000    107.703      0.000       0.016       0.016
+C(weight_opinion_others)[T.0.5]         2.015e-05   9.45e-05      0.213      0.831      -0.000       0.000
+C(weight_opinion_others)[T.0.75]       -8.084e-06   9.45e-05     -0.086      0.932      -0.000       0.000
+delta_avg_intention_SN                     0.3482      0.008     45.966      0.000       0.333       0.363
+delta_avg_intention_PMT_DP                 0.3292      0.006     52.734      0.000       0.317       0.341
+==============================================================================
+Omnibus:                       19.746   Durbin-Watson:                   1.235
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               20.220
+Skew:                           0.131   Prob(JB):                     4.07e-05
+Kurtosis:                       3.145   Cond. No.                         330.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
