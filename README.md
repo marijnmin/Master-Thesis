@@ -32,6 +32,7 @@ Main research question:
 
 ## Repository Structure
 
+```text
 ├── LICENSE.txt               # Legal open-source license for the repository
 ├── README.md                 # Project overview and info
 ├── requirements.txt          # Python dependencies required to run the project
@@ -63,6 +64,7 @@ Main research question:
     ├── functions.py          # Additional functions used  
     ├── model.py              # Python file containing the model class
     ├── run_model.py          # Setup for non-parallelised model runs 
+```
 
 ## Notes
 
