@@ -28,7 +28,6 @@ Main research question:
 > How can the co-evolutionary restructuring of social networks be modeled
 > to better understand the diffusion of household flood adaptation behavior?
 
-## Repository Structure
 
 ## Repository Structure
 
