@@ -4,6 +4,9 @@ This repository contains the code developed for the MSc thesis:
 
 "Co-Evolutionary Social Network Dynamics in Household Flood Adaptation"
 
+The document containing the master thesis research project can be found at:
+https://resolver.tudelft.nl/uuid:c3e3c519-936b-49fc-bbab-a5f92b22514d
+
 ## Overview
 
 This project extends the Flood Adaptation via Social Transformation
@@ -32,6 +35,7 @@ Main research question:
 
 ## Repository Structure
 
+'''text
 ├── LICENSE.txt               # Legal open-source license for the repository
 ├── README.md                 # Project overview and info
 ├── requirements.txt          # Python dependencies required to run the project
@@ -63,6 +67,7 @@ Main research question:
     ├── functions.py          # Additional functions used  
     ├── model.py              # Python file containing the model class
     ├── run_model.py          # Setup for non-parallelised model runs 
+'''
 
 ## Notes
 
