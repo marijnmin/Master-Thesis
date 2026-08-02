@@ -30,9 +30,41 @@ Main research question:
 
 ## Repository Structure
 
-src/model         Core model implementation (Model class)
-src/agent         Agent class
-experiments/      Simulation experiments (EXP1–EXP5)
-notebooks/Experiments analysis       Data analysis notebooks and scripts
-results           Experiment data output files
-reports           Includes all figures used for the thesis report
+## Repository Structure
+
+├── LICENSE.txt               # Legal open-source license for the repository
+├── README.md                 # Project overview and info
+├── requirements.txt          # Python dependencies required to run the project
+├── setup.py                  # Package installation script
+├── .gitignore                # Files and directories ignored by Git
+├── data                      # Project datasets
+│   ├── processed             # Cleaned and transformed data ready for modeling
+│   │   ├── logistic_regression_PMT  # Processed data for PMT logistic regression models
+│   │   └── network_structures       # Processed network graph data
+│   └── raw                   # Original survey data
+├── experiments               # Scripts and configurations for running experiments and collecting data
+├── notebooks                 # Jupyter notebooks for analysis
+│   ├── Experiments analysis  # Notebooks evaluating experimental outcomes
+│   └── Preliminary data analysis # Initial analyses to understand model mechanics
+├── reports                   # Formal experiment logs and documentation
+│   ├── EXP1 results          # Figures for Experiment 1
+│   ├── EXP2 results          # Figures for Experiment 2
+│   ├── EXP3 results          # Figures for Experiment 3
+│   └── EXP4 results          # Figures for Experiment 4
+├── results                   # Generated output files from experiments and preliminary analysis
+│   ├── ANOVA                 # ANOVA statistical test outputs
+│   ├── Old results           # Archived/legacy experiment outputs
+│   └── regression_outputs    # Regression outputs
+├── src                       # Source code folder, containing the files to run the model
+    ├── agent.py              # Python file containing the agent class  
+    ├── batch_run_model.py    # Setup for paralellised model runs
+    ├── datacollection_district.py          # Sets up datacollection to collect data within districts   
+    ├── datacollection.py     # Allows data collection in paralellised model runs
+    ├── functions.py          # Additional functions used  
+    ├── model.py              # Python file containing the model class
+    ├── run_model.py          # Setup for non-parallelised model runs 
+
+## Notes
+
+- Data/raw folder is empty, as the raw data is not used in this research
+- src/delftblue includes an additional set of agent and model python files that were used specifically to run experiments on the DHPC.
