@@ -4,13 +4,14 @@ This repository contains the code developed for the MSc thesis:
 
 "Co-Evolutionary Social Network Dynamics in Household Flood Adaptation"
 
-The document containing the master thesis research project can be found at:
-https://resolver.tudelft.nl/uuid:c3e3c519-936b-49fc-bbab-a5f92b22514d
-
 ## Overview
 
 This project extends the Flood Adaptation via Social Transformation
 (FAST-ABM) framework with co-evolutionary social network dynamics.
+This original model can be found at:
+https://github.com/thoridw/FAST-ABM
+
+FAST-ABM has been used in the work by Wagenblast, Thorid and Warnier, Martijn and Filatova, Tatiana, Evolving social norm perceptions create potential tipping points for transformational climate change adaptation (May 01, 2026). Available at SSRN: https://ssrn.com/abstract=6751340 or http://dx.doi.org/10.2139/ssrn.6751340
 
 The extension introduces:
 
@@ -24,7 +25,8 @@ influence the diffusion of household flood adaptation behavior.
 
 ## Thesis
 
-This repository accompanies the MSc thesis of Marijn Min.
+This repository accompanies the MSc thesis of Marijn Min. The thesis can be found at:
+https://resolver.tudelft.nl/uuid:c3e3c519-936b-49fc-bbab-a5f92b22514d
 
 Main research question:
 
@@ -33,9 +35,7 @@ Main research question:
 
 ## Repository Structure
 
-## Repository Structure
-
-'''text
+```text
 ├── LICENSE.txt               # Legal open-source license for the repository
 ├── README.md                 # Project overview and info
 ├── requirements.txt          # Python dependencies required to run the project
@@ -67,7 +67,7 @@ Main research question:
     ├── functions.py          # Additional functions used  
     ├── model.py              # Python file containing the model class
     ├── run_model.py          # Setup for non-parallelised model runs 
-'''
+```
 
 ## Notes
 
